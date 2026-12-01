@@ -16,7 +16,7 @@ Repositório com as atividades, materiais de apoio e tarefas da disciplina de C�
 | [Atividade_Interpolacao_Polinomial.ipynb](Atividade_Interpolacao_Polinomial.ipynb) | Atividade Polinômio de Lagrange | 11/11 | Atividade sobre interpolação polinomial usando o polinômio de Lagrange. |
 | [Tarefa_Interpolacao_Erros.ipynb](Tarefa_Interpolacao_Erros.ipynb) | Atividade Interpolação | 18/11 | Tarefa sobre interpolação, com foco na análise dos erros. |
 
-## Minha Poesia Matemática
+## Minha Literatura Matemática
 
 **POESIA MATEMÁTICA - Millôr Fernandes**
 
