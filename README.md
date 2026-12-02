@@ -12,14 +12,14 @@ Repositório com as aulas, atividades e materiais de apoio da disciplina de Cál
 
 | Arquivo | Solicitação | Data | Descrição | Aula(s) relacionada(s) |
 | --- | --- | --- | --- | --- |
-| [Atividade1.ipynb](Atividade1.ipynb) | Atividade I | 24/08 | Primeira atividade da disciplina, feita em notebook Jupyter. | [Aula 2](aula_02_calculo_numerico_aluno.ipynb) |
+| [Atividade1.ipynb](Atividade1.ipynb) | Atividade I | 24/08 | Primeira atividade da disciplina, feita em notebook Jupyter. | [Aula 2](aula_02_calculo_numerico_aluno.ipynb), [Aula 3](aula_03_calculo_numerico_aluno.ipynb) |
 | [Atividade_2.ipynb](Atividade_2.ipynb) | Atividade II – Overflow | 02/09 | Atividade sobre overflow e os limites da representação numérica no computador. | [Aula 3](aula_03_calculo_numerico_aluno.ipynb), [Aula 4](aula_4_base_numerica_calculo_numerico.ipynb) |
 | [atividade_3_28_09.ipynb](atividade_3_28_09.ipynb) | Atividade III | 28/09 | Terceira atividade da disciplina, em notebook Jupyter. | [Aula 5](Aula_5_Introducao_Ponto_Fixo_Babilonico.ipynb), [Aula 7](aula_7_introducao_ponto_fixo_babilonico.ipynb), [Aula 8](Aula_8_Newton_Secantes_Calculo_Numerico.ipynb), [Bolzano e Bisseção](Aula_TVI_Bolzano_Bissecao_GeoGebra%281%29.ipynb) |
 | [gauss_3d.gif](gauss_3d.gif) | Animação da Eliminação de Gauss | 30/09 | Animação em 3D que mostra o passo a passo da Eliminação de Gauss. | [Gauss e LU](Sistemas_Lineares_Gauss_LU.ipynb) |
 | [atividade_sistemas_lineares.ipynb](atividade_sistemas_lineares.ipynb) | Atividade Sistemas Lineares | 05/10 | Atividade sobre métodos de resolução de sistemas de equações lineares. | [Gauss e LU](Sistemas_Lineares_Gauss_LU.ipynb), [Cholesky](Aula_Cholesky_Calculo_Numerico.ipynb) |
-| [Atividade Gauss-Seidel.pdf](Atividade%20Gauss-Seidel.pdf) | Atividade Gauss-Seidel | 19/10 | Atividade sobre o método iterativo de Gauss-Seidel, entregue em PDF. | [Método SOR](Aula_Metodo_SOR_Calculo_Numerico.ipynb) |
+| [Atividade Gauss-Seidel.pdf](Atividade%20Gauss-Seidel.pdf) | Atividade Gauss-Seidel | 19/10 | Atividade sobre o método iterativo de Gauss-Seidel, entregue em PDF. | [Gauss e LU](Sistemas_Lineares_Gauss_LU.ipynb), [Método SOR](Aula_Metodo_SOR_Calculo_Numerico.ipynb) |
 | [Atividade_Interpolacao_Polinomial.ipynb](Atividade_Interpolacao_Polinomial.ipynb) | Atividade Polinômio de Lagrange | 11/11 | Atividade sobre interpolação polinomial usando o polinômio de Lagrange. | [Interpolação de Lagrange](Aula_Interpolacao_Lagrange_Calculo_Numerico%287%29.ipynb), [Atividade explanatória](Atividade_Explanatoria_Interpolacao_Polinomial.ipynb) |
-| [Tarefa_Interpolacao_Erros.ipynb](Tarefa_Interpolacao_Erros.ipynb) | Atividade Interpolação | 18/11 | Tarefa sobre interpolação, com foco na análise dos erros. | [Continuação de Interpolação](Continuacao_Interpolacao_Calculo_Numerico%282%29.ipynb) |
+| [Atividade_Interpolacao_Erros.ipynb](Atividade_Interpolacao_Erros.ipynb) | Atividade Interpolação | 18/11 | Tarefa sobre interpolação, com foco na análise dos erros. | [Continuação de Interpolação](Continuacao_Interpolacao_Calculo_Numerico%282%29.ipynb), [Tarefa Interpolação Erros](Tarefa_Interpolacao_Erros.ipynb) |
 
 ## Minha Literatura Matemática
 
